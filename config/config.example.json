@@ -1,0 +1,41 @@
+{
+  "video_processing": {
+    "input_folder": "videos/input",
+    "output_folder": "videos/output",
+    "max_duration": 58,
+    "target_resolution": {
+      "width": 720,
+      "height": 1280
+    },
+    "video_settings": {
+      "codec": "libx264",
+      "preset": "medium",
+      "crf": 23
+    },
+    "audio_settings": {
+      "codec": "aac",
+      "bitrate": "128k"
+    }
+  },
+  "vk_settings": {
+    "client_id": "",
+    "api_version": "5.199",
+    "group_ids": [],
+    "scopes": "video,groups,wall,photos,offline",
+    "upload_delay": 2.0,
+    "max_retries": 7,
+    "retry_delay": 1.5
+  },
+  "paths": {
+    "data_folder": "data",
+    "logs_folder": "logs",
+    "titles_file": "data/titles.txt",
+    "description_file": "data/description.txt",
+    "token_file": "data/token.txt"
+  },
+  "logging": {
+    "level": "INFO",
+    "format": "%(asctime)s - %(levelname)s - %(message)s",
+    "file": "logs/app.log"
+  }
+}
